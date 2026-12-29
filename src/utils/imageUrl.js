@@ -2,7 +2,7 @@ const IS_DEV = import.meta.env.DEV;
 
 const API_ORIGIN =
   import.meta.env.VITE_SERVER_URL ||
-  (import.meta.env.VITE_API_BASE || 'http://localhost:5005/api').replace(/\/api\/?$/, '');
+  (import.meta.env.VITE_API_BASE || 'https://sadhulaxmi-ngo-backend-akvk.onrender.com/api').replace(/\/api\/?$/, '');
 
 export function resolveImageUrl(path) {
   if (!path) return '';
